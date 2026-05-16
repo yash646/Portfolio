@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header{
+    background: #222;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    position: relative;
+}
+
+header h1{
+    font-size: 40px;
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover{
+    color: #00bcd4;
+}
+
+.hide{
+    display: none;
+}
+
+.container{
+    width: 85%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0; 
+}
+
+section{
+    background: white;
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2{
+    margin-bottom: 15px;
+    color: #00bcd4;
+}
+
+.profile-img{
+    width: 180px;
+    height: 180px;
+    margin: 20px auto;
+    border-radius: 50%;
+    border: 5px solid #00bcd4;
+    object-fit: cover;
+    display: block;
+}
+
+#bio{
+    text-align: center;
+}
+
+#skills ul{
+    list-style: none;
+}
+
+#skills li{
+    background: #139fbb;
+    color: white;
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 18px;
+    border-radius: 25px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* Skills Hover Effect */
+#skills li:hover{
+    background: #413e3e;
+}
+
+.experience-box{
+    margin-bottom: 20px;
+    padding: 15px;
+    border-left: 5px solid #000408;
+    background: #f9f9f9;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+form input,
+form textarea{
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button{
+    padding: 12px;
+    background: #00bcd4;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover{
+    background: #0097a7;
+}
+
+footer{
+    text-align: center;
+    background: #222;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+    clear: both;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size: 30px;
+    }
+
+    nav a{
+        display: block;
+        margin: 10px 0;
+    }
+
+    .profile-img{
+        display: block;
+        margin: 20px auto;
+    }
+}
